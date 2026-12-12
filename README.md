@@ -1,6 +1,6 @@
 # 🌊🤿 Expedição 7 Mares — Operação ROV
 
-Jogo educativo interativo desenvolvido como atividade extensionista do curso de **Bacharelado em Engenharia de Computação**, vinculado ao **Programa de Ação e Difusão Cultural**[cite: 14, 16].
+Jogo educativo interativo desenvolvido como atividade extensionista do curso de **Bacharelado em Engenharia de Computação**, vinculado ao **Programa de Ação e Difusão Cultural**.
 
 **Autora:** Beatriz Soutilha Paula  
 **Local e Data:** Rio de Janeiro, Dezembro de 2026  
@@ -54,7 +54,7 @@ Assumindo o papel de piloto de um veículo submarino remotamente operado (ROV), 
 
 ## 4. Arquitetura Técnica
 
-* **Single-File Web App (`7ROV.html`):** Desenvolvido sem bibliotecas ou assets externos, garantindo execução instantânea e offline em qualquer navegador moderno.
+* **Single-File Web App (`index.html`):** Desenvolvido sem bibliotecas ou assets externos, garantindo execução instantânea e offline em qualquer navegador moderno.
 * **Renderização em `<canvas>`:** Efeitos visuais procedurais de raios de luz solar, neve marinha, bolhas, partículas bioluminescentes e ondas de sonar.
 * **Áudio Procedural (`Web Audio API`):** Toda a trilha sonora ambiente (drone grave, pings de sonar e melodia pentatônica responsiva ao tempo restante) e os efeitos sonoros são sintetizados em tempo real via código JavaScript.
 * **Persistência Local (`localStorage`):** Armazenamento de recordes por nível de dificuldade (Fácil, Médio e Difícil), controle de tutorial inicial e histórico de curiosidades exibidas.
@@ -63,5 +63,5 @@ Assumindo o papel de piloto de um veículo submarino remotamente operado (ROV), 
 
 ## 5. Como Executar
 
-1. Baixe o arquivo `7ROV.html` deste repositório e abra-o em qualquer navegador (Chrome, Edge, Safari ou Firefox) no celular ou computador.
-2. Ou acesse diretamente pela versão hospedada no **GitHub Pages** *(adicione aqui o link após publicar)*.
+1. Baixe o arquivo `index.html` deste repositório e abra-o em qualquer navegador (Chrome, Edge, Safari ou Firefox) no celular ou computador.
+2. Ou acesse diretamente pela versão hospedada no **GitHub Pages** *([Expedição 7 Mares Operação ROV](https://beatrizsoutilha.github.io/Expedicao-7-Mares-Operacao-ROV/))*.
